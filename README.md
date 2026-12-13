@@ -1,6 +1,6 @@
 # DG Interns Hub - Week 8: Capstone Project
 
-**Author:** [Tamaru Naam]  
+**Author:** Vaja Karan  
 **Role Goal:** Junior Penetration Tester / VAPT Analyst / Cyber Security Professional  
 **Duration:** Week 8 Capstone (Summarizing Weeks 1-8)  
 
